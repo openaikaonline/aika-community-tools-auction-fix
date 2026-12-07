@@ -17,7 +17,7 @@ VIEW required by the Aika Online auction system.
 
 The script asks for the MySQL password securely and never stores it.
 
-## Provenance / license
+## License
 
-Shared on the RaGEZONE forum by Rafaellor. No license was granted by the
-original author; redistributed for reference only. See [NOTICE.md](NOTICE.md).
+No license was granted by the original author; this copy is redistributed for
+reference only. See [NOTICE.md](NOTICE.md).
